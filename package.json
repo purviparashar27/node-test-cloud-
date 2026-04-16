@@ -1,0 +1,23 @@
+{
+  "name": "test-cloud-",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/purviparashar27/node-test-cloud-.git"
+  },
+  "keywords": [],
+  "author": "Purvi parashar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/purviparashar27/node-test-cloud-/issues"
+  },
+  "homepage": "https://github.com/purviparashar27/node-test-cloud-#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
